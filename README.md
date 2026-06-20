@@ -14,9 +14,6 @@ This repository contains the work completed as part of the DecodeLabs Internship
 ## Technologies Used
 
 * Add the programming language(s) used
-* Add the framework(s) used
-* Add the database used (if applicable)
-* Add any additional tools or libraries
 
 ## Project Structure
 
